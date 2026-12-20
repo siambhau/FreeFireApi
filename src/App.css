@@ -420,7 +420,6 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
   }
 }
 
-/* Shared FreeFireApi reference theme */
 :root {
   color-scheme: light;
   --action: var(--gold);
@@ -707,7 +706,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
   font-size: 8px;
 }
 
-.sec-wrap { padding-top: 37px; }
+.sec-wrap { padding-top: 37px; scroll-margin-top: calc(var(--topbar-h) - 14px); }
 .sec-heading {
   gap: 11px;
   margin-bottom: 13px;
@@ -760,6 +759,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
 
 .ep-card {
   margin: 18px 0 25px;
+  scroll-margin-top: calc(var(--topbar-h) + 16px);
   border-color: var(--line);
   border-radius: 13px;
   background: var(--surface);
@@ -961,3 +961,21 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
   .sec-heading-icon { width: 33px; height: 33px; }
   .param-table th, .param-table td { padding: 8px 9px; }
 }
+
+.ep-note {
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+}
+.ep-note a { font-weight: 600; }
+
+.free-badge {
+  color: #146637;
+  background: var(--live-soft);
+  border-color: #BEE7CC;
+}
+.group-card-free {
+  z-index: 1;
+}
+
