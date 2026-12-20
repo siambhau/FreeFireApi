@@ -21,7 +21,6 @@
   --danger-soft: #FDEDED;
   --surface: #fff;
 
-  /* Keep the existing docs component vocabulary, mapped to the shared API theme. */
   --orange: var(--gold);
   --orange-light: #D2AA57;
   --orange-dim: rgba(198,151,47,.10);
@@ -86,8 +85,6 @@ a:hover { text-decoration: underline; }
 img { max-width: 100%; }
 #root { width: 100%; }
 
-
-
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(16px); }
   to   { opacity: 1; transform: translateY(0); }
@@ -137,8 +134,6 @@ img { max-width: 100%; }
   opacity: 1;
   transform: translateY(0);
 }
-
-
 
 .topbar {
   position: fixed;
@@ -276,15 +271,11 @@ img { max-width: 100%; }
 .hamburger:hover { background: var(--gray-100); color: var(--text); }
 .hamburger svg { display: block; }
 
-
-
 .docs-layout {
   padding-top: var(--topbar-h);
   display: flex;
   min-height: 100vh;
 }
-
-
 
 .sidebar {
   position: fixed;
@@ -402,8 +393,6 @@ img { max-width: 100%; }
   backdrop-filter: blur(2px);
 }
 
-
-
 .docs-main {
   margin-left: var(--sidebar-w);
   flex: 1;
@@ -414,8 +403,6 @@ img { max-width: 100%; }
   margin: 0 auto;
   padding: 40px 40px 100px;
 }
-
-
 
 .hero {
   position: relative;
@@ -570,8 +557,6 @@ img { max-width: 100%; }
   font-weight: 500;
 }
 
-
-
 .section-label {
   display: flex;
   align-items: center;
@@ -665,8 +650,6 @@ img { max-width: 100%; }
   padding: 2px 6px;
 }
 
-
-
 .sec-wrap {
   padding: 36px 0 0;
 }
@@ -703,8 +686,6 @@ img { max-width: 100%; }
 .sec-heading:hover .anchor { opacity: 1; }
 .sec-heading .anchor:hover { color: var(--orange); }
 
-
-
 .sec-badges {
   display: flex;
   flex-wrap: wrap;
@@ -734,8 +715,6 @@ img { max-width: 100%; }
   color: var(--gray-600);
 }
 
-
-
 .desc-block {
   background: var(--yellow-bg);
   border: 1px solid var(--yellow-border);
@@ -748,8 +727,6 @@ img { max-width: 100%; }
   line-height: 1.6;
 }
 .desc-block b, .desc-block strong { color: var(--text); }
-
-
 
 .ep-card {
   border: 1px solid var(--border);
@@ -790,7 +767,6 @@ img { max-width: 100%; }
   padding: 0 2px;
   margin-bottom: -4px;
 }
-
 
 .ep-wrap {
   margin: 24px 0 14px;
@@ -841,8 +817,6 @@ img { max-width: 100%; }
 }
 .ep-sep { color: var(--gray-300); font-size: 14px; }
 .ep-title { font-size: 13px; color: var(--text-muted); font-weight: 500; }
-
-
 
 .code-wrap {
   position: relative;
@@ -906,8 +880,6 @@ img { max-width: 100%; }
   border: 1px solid var(--orange-border);
 }
 
-
-
 .sub-method {
   display: inline-flex;
   align-items: center;
@@ -933,8 +905,6 @@ img { max-width: 100%; }
   justify-content: center;
   flex-shrink: 0;
 }
-
-
 
 .table-wrap { overflow-x: auto; margin: 10px 0; }
 .param-table {
@@ -989,8 +959,6 @@ img { max-width: 100%; }
 .req-no  { color: var(--gray-400); }
 .req-alt { color: var(--yellow); font-weight: 700; }
 
-
-
 .coll {
   border: 1px solid var(--border);
   border-radius: 10px;
@@ -1027,8 +995,6 @@ img { max-width: 100%; }
   border-top: 1px solid var(--border);
   background: var(--white);
 }
-
-
 
 .step-table {
   width: 100%;
@@ -1067,8 +1033,6 @@ img { max-width: 100%; }
   background: var(--orange-dim2);
 }
 
-
-
 .regions-table {
   width: 100%;
   border-collapse: collapse;
@@ -1106,8 +1070,6 @@ img { max-width: 100%; }
   color: var(--orange);
   border: 1px solid var(--orange-border);
 }
-
-
 
 .error-table {
   width: 100%;
@@ -1148,8 +1110,6 @@ img { max-width: 100%; }
 .status-404 { background: var(--purple-bg); color: var(--purple); }
 .status-504 { background: var(--yellow-bg); color: var(--yellow); }
 
-
-
 .auth-note {
   background: var(--orange-dim2);
   border: 1px solid var(--orange-border);
@@ -1168,8 +1128,6 @@ img { max-width: 100%; }
   margin-top: 1px;
 }
 .auth-note b { color: var(--text); }
-
-
 
 .contact-wrap {
   background: linear-gradient(135deg, #fff8f4, #fff);
@@ -1214,22 +1172,16 @@ img { max-width: 100%; }
 .contact-link.web:hover { background: var(--orange-light); }
 .copyright { color: var(--gray-400); font-size: 12px; margin-top: 20px; }
 
-
-
 .divider {
   border: none;
   border-top: 1px solid var(--border2);
   margin: 0;
 }
 
-
-
 ::-webkit-scrollbar { width: 6px; height: 5px; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: var(--gray-200); border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--gray-300); }
-
-
 
 @media (max-width: 920px) {
   :root { --sidebar-w: 0px; }
